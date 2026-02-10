@@ -1,0 +1,73 @@
+{
+  "users": [],
+  "tests": [],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What does HTML stand for?",
+      "options": [
+        "Hyper Text Markup Language",
+        "Home Tool Markup Language",
+        "Hyperlinks and Text Markup Language",
+        "Hyper Transfer Markup Language"
+      ],
+      "answerIndex": 0,
+      "createdAt": 1735689600000
+    },
+    {
+      "id": "q2",
+      "question": "Which CSS property controls text size?",
+      "options": [
+        "font-style",
+        "text-size",
+        "font-size",
+        "text-style"
+      ],
+      "answerIndex": 2,
+      "createdAt": 1735689600000
+    },
+    {
+      "id": "q3",
+      "question": "Which JavaScript keyword declares a block-scoped variable?",
+      "options": [
+        "var",
+        "let",
+        "const",
+        "Both let and const"
+      ],
+      "answerIndex": 3,
+      "createdAt": 1735689600000
+    },
+    {
+      "id": "q4",
+      "question": "Which HTTP method is typically used to fetch data?",
+      "options": [
+        "POST",
+        "GET",
+        "PUT",
+        "PATCH"
+      ],
+      "answerIndex": 1,
+      "createdAt": 1735689600000
+    },
+    {
+      "id": "q5",
+      "question": "What does SQL stand for?",
+      "options": [
+        "Structured Question Language",
+        "Simple Query Logic",
+        "Structured Query Language",
+        "System Query Language"
+      ],
+      "answerIndex": 2,
+      "createdAt": 1735689600000
+    }
+  ],
+  "config": {
+    "durationMinutes": 60,
+    "totalQuestions": 50,
+    "passPercentage": 40,
+    "marksPerQuestion": 1,
+    "courseName": "MCQs Certification Test"
+  }
+}

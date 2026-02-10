@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard | Threshold Collegiate</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="student">
+  <header class="site-header compact">
+    <nav class="nav container-wide">
+      <div class="brand">Threshold Collegiate</div>
+      <div class="nav-links">
+        <a href="/index.html">Home</a>
+        <a href="/student.html" class="active">Dashboard</a>
+        <a href="#" id="logout-link">Logout</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container-wide">
+    <section class="card">
+      <h2 id="welcome">Student Dashboard</h2>
+      <div id="dashboard" class="centered">
+        <button id="open-instruction" class="big-btn">Start Test</button>
+      </div>
+      <div id="instruction-page" class="hidden instruction">
+        <h3>Test Instructions</h3>
+        <ul id="instruction-list"></ul>
+        <button id="start-test">Start Test</button>
+      </div>
+      <div id="test-page" class="hidden">
+        <div class="top-bar">
+          <span id="progress"></span>
+          <span id="timer" class="timer"></span>
+        </div>
+        <div id="question-box"></div>
+        <button id="next-btn">Next</button>
+      </div>
+      <div id="result-page" class="hidden"></div>
+    </section>
+
+    <section class="card">
+      <h3>Your Attempt History</h3>
+      <div id="history-list"></div>
+    </section>
+  </main>
+
+  <section id="toast" class="toast hidden"></section>
+  <footer class="site-footer">© <span id="year"></span> Threshold Collegiate. All rights reserved.</footer>
+  <script src="app.js"></script>
+</body>
+</html>

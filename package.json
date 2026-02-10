@@ -1,0 +1,9 @@
+{
+  "name": "online-testing-system",
+  "version": "1.0.0",
+  "description": "MCQ based online testing system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
